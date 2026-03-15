@@ -14,11 +14,11 @@ MYNT: Material You New Tab is a versatile browser extension that personalizes yo
 
 <div align="center">
 
-![License](https://img.shields.io/github/license/prem-k-r/MaterialYouNewTab)
-![Last Commit](https://img.shields.io/github/last-commit/prem-k-r/MaterialYouNewTab)
-![GitHub contributors](https://img.shields.io/github/contributors/prem-k-r/MaterialYouNewTab)
-![GitHub stars](https://img.shields.io/github/stars/prem-k-r/MaterialYouNewTab)
-![GitHub forks](https://img.shields.io/github/forks/prem-k-r/MaterialYouNewTab)
+![License](https://img.shields.io/github/license/HamiraniAnsh/MaterialYou-NewTab)
+![Last Commit](https://img.shields.io/github/last-commit/prem-k-r/MaterialYou-NewTab)
+![GitHub contributors](https://img.shields.io/github/contributors/prem-k-r/MaterialYou-NewTab)
+![GitHub stars](https://img.shields.io/github/stars/prem-k-r/MaterialYou-NewTab)
+![GitHub forks](https://img.shields.io/github/forks/prem-k-r/MaterialYou-NewTab)
 
 [![](https://img.shields.io/chrome-web-store/v/jjpokbgpiljgndebfoljdeihhkpcpfgl.svg)](https://chrome.google.com/webstore/detail/mynt-material-you-new-tab/jjpokbgpiljgndebfoljdeihhkpcpfgl) [![](https://img.shields.io/chrome-web-store/rating/jjpokbgpiljgndebfoljdeihhkpcpfgl.svg)](https://chrome.google.com/webstore/detail/mynt-material-you-new-tab/jjpokbgpiljgndebfoljdeihhkpcpfgl) [![](https://img.shields.io/chrome-web-store/users/jjpokbgpiljgndebfoljdeihhkpcpfgl.svg)](https://chrome.google.com/webstore/detail/mynt-material-you-new-tab/jjpokbgpiljgndebfoljdeihhkpcpfgl) ‾ [![](https://img.shields.io/amo/v/mynt.svg)](https://addons.mozilla.org/en-US/firefox/addon/mynt/) [![](https://img.shields.io/amo/rating/mynt.svg)](https://addons.mozilla.org/en-US/firefox/addon/mynt/) [![](https://img.shields.io/amo/users/mynt.svg)](https://addons.mozilla.org/en-US/firefox/addon/mynt/)
 
@@ -39,7 +39,7 @@ MYNT: Material You New Tab is a versatile browser extension that personalizes yo
 
 <img src="https://i.postimg.cc/CF43Yzj1/material-you-new-Tab-poster.webp" alt="Screenshot 1" width="100%">
 
-#### 🔴 🟡 🟢 Test live: [https://prem-k-r.github.io/MaterialYouNewTab/](https://prem-k-r.github.io/MaterialYouNewTab/)
+#### 🔴 🟡 🟢 Test live: [https://HamiraniAnsh.github.io/MaterialYou-NewTab/](https://HamiraniAnsh.github.io/MaterialYou-NewTab/)
 
 ## ✨ Features
 
@@ -219,7 +219,7 @@ For a step-by-step walkthrough, watch this [installation guide video](https://yo
 
 | Language                                                                                     | Code  | Translator(s)                                                                         |
 | -------------------------------------------------------------------------------------------- | :---: | ------------------------------------------------------------------------------------- |
-| <img src='https://flagcdn.com/us.svg' width=20> &nbsp; **English**                           |  en   | [XengShi](https://github.com/XengShi/), [Prem](https://github.com/prem-k-r/)          |
+| <img src='https://flagcdn.com/us.svg' width=20> &nbsp; **English**                           |  en   | [XengShi](https://github.com/XengShi/), [Prem](https://github.com/HamiraniAnsh/)          |
 | <img src='https://flagcdn.com/sa.svg' width=20> &nbsp; **Arabic** - العربية                     | ar-SA | [Mazen](https://github.com/Mazen3Alharbi)                                             |
 | <img src='https://flagcdn.com/az.svg' width=20> &nbsp; **Azerbaijani** - Azərbaycanca        |  az   | [Hasan Bakhtiar](https://github.com/hasanbakhtiar/)                                   |
 | <img src='https://flagcdn.com/bd.svg' width=20> &nbsp; **Bangla** - বাংলা                     |  bn   | [It'z RJ](https://github.com/itz-rj-here/), [Prem](https://github.com/prem-k-r/)      |
@@ -247,7 +247,7 @@ For a step-by-step walkthrough, watch this [installation guide video](https://yo
 | <img src='https://flagcdn.com/th.svg' width=20> &nbsp; **Thai** - ภาษาไทย                 | th | [Prin](https://github.com/prinsasina)                                                |
 | <img src='https://flagcdn.com/tr.svg' width=20> &nbsp; **Turkish** - Türkçe                  |  tr   | [Nobody](https://github.com/Nobody9512), [Kerim Ölçer](https://github.com/kerimlcr)   |
 | <img src='https://flagcdn.com/ua.svg' width=20> &nbsp; **Ukrainian** - Українська | uk | [Serhii Lozytskyi](https://github.com/lozik4) |
-| <img src='https://flagcdn.com/pk.svg' width=20> &nbsp; **Urdu** - اردو                        |  ur   | [Asfandiyar Khan](https://github.com/asfand-dev)                                      |
+| <img src='https://flagcdn.com/pk.svg' width=20> &nbsp; **Urdu** - اردو                        |  ur   | [Ansh Hamirani](https://github.com/HamiraniAnsh)                                      |
 | <img src='https://flagcdn.com/uz.svg' width=20> &nbsp; **Uzbek** - O'zbek                    |  uz   | [Firdavs](https://github.com/Firdavs9512/), [S0ME2](https://github.com/S0ME2/)                                            |
 | <img src='https://flagcdn.com/vn.svg' width=20> &nbsp; **Vietnamese** - Tiếng Việt           |  vn   | [Diep](https://github.com/diepdo1810/), [Tuan](https://github.com/Tuan1-2-3)          |
 
@@ -296,10 +296,10 @@ For more details, read our [Privacy Policy](https://prem-k-r.github.io/MaterialY
 
 ## 📜 License
 
-Copyright (C) 2024-2026 Prem Kumar
+Copyright (C) 2024-2026 HamiraniAnsh
 
 Copyright (C) 2023-2025 XengShi
 
-> This extension is the continuation of XengShi's Material You NewTab [(_Learn more_)](https://github.com/prem-k-r/MaterialYouNewTab/discussions/28#discussioncomment-13837571).
+> This extension is the continuation of XengShi's Material You NewTab [(_Learn more_)](https://github.com/HamiraniAnsh/MaterialYou-NewTab/discussions/28#discussioncomment-13837571).
 
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0). This means you must **not** distribute this software, whether original or modified, to any platform **without** its source code or the reference to its original source code. See the [LICENSE](https://github.com/prem-k-r/MaterialYouNewTab/blob/main/LICENSE) file for details.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0). This means you must **not** distribute this software, whether original or modified, to any platform **without** its source code or the reference to its source code. See the [LICENSE](https://github.com/HamiraniAnsh/MaterialYou-NewTab/blob/main/LICENSE) file for details.
